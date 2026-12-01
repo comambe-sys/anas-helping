@@ -1,7 +1,26 @@
-# État du poste de Zak
+﻿# Etat du poste de Zak (mis a jour automatiquement)
 
-## 01-12-2026, soir
-- Service en marche : pont WhatsApp (depuis 13:05), passerelle Hermes et garde (relancées 16:42), tâche planifiée `AgentAMBE-POC-Zak-Garde` en cours.
-- Veille secteur désactivée. Ouverture de session automatique : non (voir A-FAIRE-ANAS §3).
-- `gh` (GitHub CLI) n'est pas installé sur le poste : les PR doivent être ouvertes depuis le web, ou installer `gh` et lancer `gh auth login`.
-- Aucun redémarrage du service effectué par le poste.
+Dernier passage : 2026-12-01 17:18 (Deployer) : **A SURVEILLER**
+Version en service : `9700765` (C:\ZakM)
+
+## Ce qui s'est passe
+System.Object[]
+
+## verifier-zak.ps1
+```
+Zak M · vérification du [numero]:18 (service en lecture seule)
+Pont           VERT   statut connected, depuis 253 min, pid 8648
+Passerelle     VERT   processus vivant, état running, WhatsApp connected, état écrit il y a 59 s
+Plugin         VERT   installé, identique à cette copie
+Cerveau        VERT   claude -p répond en 4 s (sonnet)
+Plan B         VERT   pas sur ce poste (Competences)
+Chrome LBC     ROUGE  non vérifié (-SansChrome)
+Chrome 1688    VERT   pas sur ce poste (Competences)
+Veille         VERT   armé : 02-12 vers 07:00, 16 flux ; dernier envoi [numero]
+Disque         VERT   163.8 Go libres sur C:, journaux 1 Mo
+Démarrage      VERT   AgentAMBE-POC-Zak-Garde (Running, pont + passerelle)
+
+1 point(s) rouge(s).
+```
+
+Consignes : pousser le code sur main de comambe-sys/zak-m (tests verts). Deploiement chaque nuit a 3 h, a vide.
