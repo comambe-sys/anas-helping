@@ -18,3 +18,4 @@
 - 2026-12-05 08:00 | Verifier | OK | 9700765 | verification : 0 ligne(s) rouge(s)
 - 2026-12-05 13:00 | Verifier | OK | 9700765 | verification : 0 ligne(s) rouge(s)
 - 2026-12-05 19:00 | Verifier | OK | 9700765 | verification : 0 ligne(s) rouge(s)
+- 2026-12-06 03:00 | Deployer | A SURVEILLER | 9700765 | deja a jour (9700765) ; verification : 3 ligne(s) rouge(s)
