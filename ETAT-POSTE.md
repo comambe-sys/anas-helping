@@ -1,6 +1,6 @@
 ﻿# Etat du poste de Zak (mis a jour automatiquement)
 
-Dernier passage : 2026-12-08 19:00 (Verifier) : **OK**
+Dernier passage : 2026-12-10 08:00 (Verifier) : **OK**
 Version en service : `9700765` (C:\ZakM)
 
 ## Ce qui s'est passe
@@ -8,16 +8,16 @@ Version en service : `9700765` (C:\ZakM)
 
 ## verifier-zak.ps1
 ```
-Zak M · vérification du 2026-12-08 19:00 (service en lecture seule)
-Pont           VERT   statut connected, depuis 2833 min, pid 16880
-Passerelle     VERT   processus vivant, état running, WhatsApp connected, état écrit il y a 38 s
+Zak M · vérification du 2026-12-10 08:00 (service en lecture seule)
+Pont           VERT   statut connected, depuis 51 min, pid 11928
+Passerelle     VERT   processus vivant, état running, WhatsApp connected, état écrit il y a 11 s
 Plugin         VERT   installé, identique à cette copie
 Cerveau        ROUGE  non vérifié (-SansClaude)
 Plan B         VERT   pas sur ce poste (Competences)
 Chrome LBC     ROUGE  non vérifié (-SansChrome)
 Chrome 1688    VERT   pas sur ce poste (Competences)
-Veille         VERT   armé : 09-12 vers 07:00, 16 flux ; dernier envoi 2026-12-08
-Disque         VERT   161.8 Go libres sur C:, journaux 2.7 Mo
+Veille         VERT   armé : 11-12 vers 07:00, 16 flux ; dernier envoi 2026-12-10
+Disque         VERT   162.9 Go libres sur C:, journaux 18.3 Mo
 Démarrage      VERT   AgentAMBE-POC-Zak-Garde (Running, pont + passerelle)
 
 2 point(s) rouge(s).
