@@ -1,24 +1,23 @@
 ﻿# Etat du poste de Zak (mis a jour automatiquement)
 
-Dernier passage : 2026-12-16 03:00 (Deployer) : **A SURVEILLER**
+Dernier passage : 2026-12-16 08:00 (Verifier) : **OK**
 Version en service : `9700765` (C:\ZakM)
 
 ## Ce qui s'est passe
-- deja a jour (9700765)
-- verification : 1 ligne(s) rouge(s)
+- verification : 0 ligne(s) rouge(s)
 
 ## verifier-zak.ps1
 ```
-Zak M · vérification du 2026-12-16 03:00 (service en lecture seule)
-Pont           VERT   statut connected, depuis 5700 min, pid 9864
-Passerelle     VERT   processus vivant, état running, WhatsApp connected, état écrit il y a 32 s
+Zak M · vérification du 2026-12-16 08:00 (service en lecture seule)
+Pont           VERT   statut connected, depuis 6000 min, pid 9864
+Passerelle     VERT   processus vivant, état running, WhatsApp connected, état écrit il y a 20 s
 Plugin         VERT   installé, identique à cette copie
-Cerveau        ROUGE  claude -p code 1 : Failed to authenticate: this login reached its time limit and cannot be renewed.
+Cerveau        ROUGE  non vérifié (-SansClaude)
 Plan B         VERT   pas sur ce poste (Competences)
 Chrome LBC     ROUGE  non vérifié (-SansChrome)
 Chrome 1688    VERT   pas sur ce poste (Competences)
-Veille         VERT   armé : aujourd'hui vers 07:00, 16 flux ; dernier envoi 2026-12-15
-Disque         VERT   161.1 Go libres sur C:, journaux 48.2 Mo
+Veille         VERT   armé : 17-12 vers 07:00, 16 flux ; dernier envoi 2026-12-16
+Disque         VERT   161 Go libres sur C:, journaux 48.2 Mo
 Démarrage      VERT   AgentAMBE-POC-Zak-Garde (Running, pont + passerelle)
 
 2 point(s) rouge(s).
