@@ -1,6 +1,6 @@
 ﻿# Etat du poste de Zak (mis a jour automatiquement)
 
-Dernier passage : 2026-12-28 13:00 (Verifier) : **OK**
+Dernier passage : 2026-12-28 19:00 (Verifier) : **OK**
 Version en service : `9700765` (C:\ZakM)
 
 ## Ce qui s'est passe
@@ -8,9 +8,9 @@ Version en service : `9700765` (C:\ZakM)
 
 ## verifier-zak.ps1
 ```
-Zak M · vérification du 2026-12-28 13:00 (service en lecture seule)
-Pont           VERT   statut connected, depuis 23580 min, pid 9864
-Passerelle     VERT   processus vivant, état running, WhatsApp connected, état écrit il y a 35 s
+Zak M · vérification du 2026-12-28 19:00 (service en lecture seule)
+Pont           VERT   statut connected, depuis 23940 min, pid 9864
+Passerelle     VERT   processus vivant, état running, WhatsApp connected, état écrit il y a 28 s
 Plugin         VERT   installé, identique à cette copie
 Cerveau        ROUGE  non vérifié (-SansClaude)
 Plan B         VERT   pas sur ce poste (Competences)
